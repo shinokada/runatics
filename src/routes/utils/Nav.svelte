@@ -16,8 +16,9 @@
   <NavBrand href="/">
     <span
       class="text-primary-900 dark:text-primary-500 self-center text-2xl font-semibold whitespace-nowrap lg:text-3xl"
-      >Runatics</span
     >
+      Runatics
+    </span>
   </NavBrand>
   <div class="flex justify-end">
     <DynamicCodeBlockStyle />

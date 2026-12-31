@@ -56,8 +56,10 @@
       prop.
       <a
         href="https://runatics.codewithshin.com/"
-        style="color: #dc2626; text-decoration: underline;">Read the docs</a
-      > for setup instructions.
+        style="color: #dc2626; text-decoration: underline;"
+      >
+        Read the docs
+      </a> for setup instructions.
     </p>
   </div>
 {/if}
@@ -75,8 +77,10 @@
       <code>G-XXXXXXXXXX</code>. Google Analytics will not be loaded.
       <a
         href="https://runatics.codewithshin.com/"
-        style="color: #dc2626; text-decoration: underline;">Read the docs</a
-      > for setup instructions.
+        style="color: #dc2626; text-decoration: underline;"
+      >
+        Read the docs
+      </a> for setup instructions.
     </p>
   </div>
 {/if}

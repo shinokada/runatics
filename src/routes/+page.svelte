@@ -25,13 +25,14 @@
     href="https://ko-fi.com/Z8Z2CHALG"
     target="_blank"
     aria-label="Buy Me a Coffee at ko-fi.com"
-    ><img
+  >
+    <img
       height="40"
       style="border:0px;height:40px;"
       src="https://storage.ko-fi.com/cdn/kofi3.png?v=3"
       alt="Buy Me a Coffee at ko-fi.com"
-    /></a
-  >
+    />
+  </a>
 </SupportBanner>
 
 <h1 class="my-8 flex justify-center">{removeHyphensAndCapitalize(__NAME__)}</h1>
