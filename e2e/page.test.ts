@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
 
 test.beforeEach(async ({ page }) => {
-  console.log(`Running ${test.info().title}`);
   await page.goto('/');
 });
 
