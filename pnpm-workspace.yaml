@@ -3,3 +3,4 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - runes-webkit@0.13.0
+  - runes-meta-tags@0.6.0

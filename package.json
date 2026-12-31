@@ -88,7 +88,7 @@
     "prettier-plugin-svelte": "^4.2.0",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "publint": "^0.3.25",
-    "runes-meta-tags": "^0.5.2",
+    "runes-meta-tags": "^0.6.0",
     "runes-webkit": "^0.13.0",
     "svelte": "^5.64.0",
     "svelte-check": "^4.8.2",
