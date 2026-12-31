@@ -3,7 +3,7 @@
   import { page } from '$app/state';
   import { MetaTags, deepMerge } from 'runes-meta-tags';
   import { Footer } from 'runes-webkit';
-  import { Runatics } from '$lib';
+  import { Runatics } from '#lib';
   import Nav from './utils/Nav.svelte';
 
   let { children, data } = $props();
